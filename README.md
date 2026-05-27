@@ -1,0 +1,1 @@
+# web-obrazky-konecpodpojisteni.cz
